@@ -6,7 +6,11 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 <p align="center">  
 
 
-<img width="985" height="610" alt="image" src="https://github.com/user-attachments/assets/ac9fad01-fe1d-422c-b3db-e1d155ed8da3" />
+<img width="985" height="610" alt="image" src="https://github.com/user-attachments/assets/60e3fefc-46a3-4bfe-adce-efac8a4cd3dc" />
+
+
+
+not my art, creds to the artist ! 
 
 
 <br>
