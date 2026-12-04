@@ -32,7 +32,7 @@ not my art, creds to the artist !
 
 
 <a href="https://github.com/music-town">compliment song   </a> , <a href="https://github.com/pt-of-forsaken">Pt-of-frskn Elliot 1# lover   </a> , <a href="https://github.com/pt-friendships">pt-friendships . ilysm guys  </a> , <a href="https://github.com/pt-everypony">Pt-everyponys bobette (Dandys world)</a> , <a href="https://github.com/pt-hall-of-fans">Pt-hall-of-fans Paintbrush biggest fan (II)</a>  , <a href="https://github.com/pt-ship-nominations"> pt-ship-nominations
- w @skephaloyaoi as mapicc and spokeishere! </a>  ,  <a href="https://github.com/Ponytowns-rewards"> pt-rewards as pts bbobette </a> .
+ w @skephaloyaoi  </a>  ,  <a href="https://github.com/Ponytowns-rewards"> pt-rewards as pts bbobette </a> , <a href="https://github.com/pony-town-nominations"> pt-nominations  as pts black sapphire cookie (CRK)  </a> .
 
 </details>
 
