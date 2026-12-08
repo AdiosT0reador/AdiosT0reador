@@ -5,12 +5,11 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 
 <p align="center">  
 
-
-<img width="985" height="610" alt="image" src="https://github.com/user-attachments/assets/60e3fefc-46a3-4bfe-adce-efac8a4cd3dc" />
-
+<img width="985" height="610" alt="image" src="https://github.com/user-attachments/assets/fc0d9add-51c3-4279-b670-909300304481" />
 
 
-not my art, creds to the artist ! 
+
+
 
 
 <br>
@@ -18,11 +17,13 @@ not my art, creds to the artist !
 
 <p align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=20&duration=3000&pause=9000&color=833B95&width=300&lines=Yuri+ou+Sword+." /> 
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=20&duration=3000&pause=9000&color=FFFFFF&width=300&lines=Yuri+ou+Sword+." />
+</div>
   <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=20&duration=3000&pause=9000&color=FFFFFF&width=300&lines=She+/+Her+." />
 </div>
 
-
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&size=20&duration=3000&pause=9000&color=FFFFFF&width=300&lines=+.+Make+me+your+god+." />
+</div>
   
 
 
