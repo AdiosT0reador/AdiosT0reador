@@ -62,7 +62,7 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 
 my oomfies
 
-<a href="https://github.com/sweetdovey"> lumina   </a> , <a href="https://github.com/skephaloyaoi"> Smiley    </a> , <a href="https://github.com/N0VALIT3">soren   </a> , <a href="https://github.com/hatredcreation"> liam   </a> , <a href="https://github.com/mxtnnq"> markos  </a> , <a href="https://github.com/SweetSlingshot"> kaww   </a> , <a href="https://github.com/null-leader"> null   </a> , <a href="https://github.com/antonelli"> kimi  </a>  , <a href="https://github.com/Darkheartzzz"> zadex  </a>  ++ more
+<a href="https://github.com/sweetdovey"> lumina   </a> , <a href="https://github.com/skephaloyaoi"> Smiley    </a> , <a href="https://github.com/N0VALIT3">soren   </a> , <a href="https://github.com/hatredcreation"> liam   </a> , <a href="https://github.com/mxtnnq"> markos  </a> , <a href="https://github.com/SweetSlingshot"> kaww   </a> , <a href="https://github.com/null-leader"> null   </a> , <a href="https://github.com/antoneIIi"> kimi  </a>  , <a href="https://github.com/Darkheartzzz"> zadex  </a>  ++ more
 
 </details>
 
