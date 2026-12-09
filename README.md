@@ -46,20 +46,24 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
   
 
 
+
+
+
+<br>
+
+
+<p align="center">
+
+
 <details>
-<summary>My awards</summary>
+<summary>
+  <img src="https://github.com/user-attachments/assets/7c10120e-6360-43d8-8060-b6af0b42ce5f"  width="20">
+</summary>
 
+my oomfies
 
-
-<a href="https://github.com/music-town">compliment song   </a> , <a href="https://github.com/pt-of-forsaken">Pt-of-frskn Elliot 1# lover   </a> , <a href="https://github.com/pt-friendships">pt-friendships . ilysm guys  </a> , <a href="https://github.com/pt-everypony">Pt-everyponys bobette (Dandys world)</a> , <a href="https://github.com/pt-hall-of-fans">Pt-hall-of-fans Paintbrush biggest fan (II)</a>  , <a href="https://github.com/pt-ship-nominations"> pt-ship-nominations
- w @skephaloyaoi  </a>  ,  <a href="https://github.com/Ponytowns-rewards"> pt-rewards as pts bbobette </a> , <a href="https://github.com/pony-town-nominations"> pt-nominations  as pts black sapphire cookie (CRK)  </a> .
+<a href="https://github.com/sweetdovey"> lumina   </a> , <a href="https://github.com/skephaloyaoi"> Smiley    </a> , <a href="https://github.com/N0VALIT3">soren   </a> , <a href="https://github.com/hatredcreation"> liam   </a> , <a href="https://github.com/mxtnnq"> markos  </a> , <a href="https://github.com/SweetSlingshot"> kaww   </a> , <a href="https://github.com/null-leader"> null   </a> , <a href="https://github.com/antonelli"> kimi  </a>  , <a href="https://github.com/Darkheartzzz"> zadex  </a>  ++ more
 
 </details>
-
-
-
-
-
-
 
 
