@@ -21,8 +21,10 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 
 <br>
 
-![BADGE](https://img.shields.io/badge/make-me-000000?style=flat-square&labelColor=FFFFFF&color=000000) <img width="20" height="20" alt="tumblr_ae8a7be8ff2074a4c0c0d33276e20524_2cb267df_75" src="https://github.com/user-attachments/assets/f6d10155-1982-4c66-8fa3-1e44e8a440a6" />  ![BADGE](https://img.shields.io/badge/your-god-000000?style=flat-square&labelColor=FFFFFF&color=000000) <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/e896da26-c690-43fa-b517-fd29228ee39f" />
-
+<a href="https://hits.sh/github.com/AdiosT0reador/">
+  <img src="https://hits.sh/github.com/AdiosT0reador.svg?label=Zombies%20%E2%99%A1&extraCount=100&color=FFFFFF&labelColor=000000"/>
+</a>
+<img width="20" height="20" alt="tumblr_ae8a7be8ff2074a4c0c0d33276e20524_2cb267df_75" src="https://github.com/user-attachments/assets/f6d10155-1982-4c66-8fa3-1e44e8a440a6" /> 
 
 
 
@@ -57,7 +59,7 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 
 <details>
 <summary>
-  <img src="https://github.com/user-attachments/assets/7c10120e-6360-43d8-8060-b6af0b42ce5f"  width="20">
+  <img src="https://github.com/user-attachments/assets/e896da26-c690-43fa-b517-fd29228ee39f"  width="20">
 </summary>
 
 my oomfies
