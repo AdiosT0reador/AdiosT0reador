@@ -28,12 +28,35 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 
 
 
-<img width="1080" height="1236" alt="image" src="https://github.com/user-attachments/assets/eec34fd5-ffc6-48c0-bd50-8422e61ea125" />
 
+<br>
+
+
+
+
+
+<div align="center">
+
+<details>
+<summary>
+  <img src="https://github.com/user-attachments/assets/e896da26-c690-43fa-b517-fd29228ee39f" width="20">
+</summary>
+
+my oomfies
+
+<a href="https://github.com/sweetdovey"> lumina </a> , <a href="https://github.com/skephaloyaoi"> Smiley </a> , <a href="https://github.com/N0VALIT3">soren</a> , <a href="https://github.com/hatredcreation"> liam </a> , <a href="https://github.com/mxtnnq"> markos </a> , <a href="https://github.com/SweetSlingshot"> kaww </a> , <a href="https://github.com/null-leader"> null </a> , <a href="https://github.com/antoneIIi"> kimi </a> , <a href="https://github.com/Darkheartzzz"> zadex </a> ++ more
+
+</details>
+
+</div>
 
 
 
 <br>
+
+
+
+
 
 
 <p align="center">
@@ -47,6 +70,7 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 </div>
   
 
+<img width="1080" height="1236" alt="image" src="https://github.com/user-attachments/assets/eec34fd5-ffc6-48c0-bd50-8422e61ea125" />
 
 
 
@@ -54,18 +78,19 @@ leave me a wish in my <a href="https://decomytree.net/t/rx2z55">tree!   </a>
 <br>
 
 
-<p align="center">
 
 
-<details>
-<summary>
-  <img src="https://github.com/user-attachments/assets/e896da26-c690-43fa-b517-fd29228ee39f"  width="20">
-</summary>
+<a href="https://decomytree.net/t/rx2z55">
+  <img src="https://github.com/user-attachments/assets/14685186-29ab-4732-beff-f3aeb5ed5e78" width="150">
+</a>  <a href="https://justze.atabook.org/">
+  <img src="https://github.com/user-attachments/assets/ebf11201-4cb0-4342-b3ba-7073fdba27ba" width="150">
+</a>  <a href="https://blueberrysealll.straw.page/">
+  <img src="https://github.com/user-attachments/assets/d2ec74b3-3cd0-4716-9964-5cf3fc9c6a9e" width="150">
+</a>
 
-my oomfies
 
-<a href="https://github.com/sweetdovey"> lumina   </a> , <a href="https://github.com/skephaloyaoi"> Smiley    </a> , <a href="https://github.com/N0VALIT3">soren   </a> , <a href="https://github.com/hatredcreation"> liam   </a> , <a href="https://github.com/mxtnnq"> markos  </a> , <a href="https://github.com/SweetSlingshot"> kaww   </a> , <a href="https://github.com/null-leader"> null   </a> , <a href="https://github.com/antoneIIi"> kimi  </a>  , <a href="https://github.com/Darkheartzzz"> zadex  </a>  ++ more
 
-</details>
+
+
 
 
