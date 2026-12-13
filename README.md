@@ -45,7 +45,7 @@
 ppl i really love !! ♡
 
 
-<a href="https://github.com/prwttyseal"> May ♡  </a> , <a href="https://github.com/sweetdovey"> lumina ♡ </a> , <a href="https://github.com/skephaloyaoi"> Smiley  ♡ </a> , <a href="https://github.com/N0VALIT3">soren ♡ </a> , <a href="https://github.com/hatredcreation"> liam  ♡ </a> , <a href="https://github.com/villagerslord"> markos ♡ </a> , <a href="https://github.com/SweetSlingshot"> kaww ♡ </a> , <a href="https://github.com/null-leader"> null ♡ </a> , <a href="https://github.com/antoneIIi"> kimi ♡ </a> , <a href="https://github.com/Darkheartzzz"> zadex ♡ </a> ++ more
+<a href="https://github.com/prwttyseal"> May ♡  </a> , <a href="https://github.com/sweetdovey"> lumina ♡ </a> , <a href="https://github.com/skephaloyaoi"> Smiley   </a> , <a href="https://github.com/N0VALIT3">soren  </a> , <a href="https://github.com/hatredcreation"> liam  </a> , <a href="https://github.com/villagerslord"> markos  </a> , <a href="https://github.com/SweetSlingshot"> kaww  </a> , <a href="https://github.com/null-leader"> null  </a> , <a href="https://github.com/landorable"> piastri </a> , <a href="https://github.com/Darkheartzzz"> zadex  </a> ++ more
 
 </details>
 
